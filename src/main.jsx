@@ -34,7 +34,7 @@ const services = [
   {category:'Extras', icon:Send, color:'#a78bfa', name:'Telegram Bot Starts', price:0.20, min:50, unit:'50'}
 ];
 
-function Logo(){return <a className="brand" href="#"><img src="/zimboost-mark.svg"/><span>Zim<span className="grad">Boost</span></span></a>}
+function Logo(){return <a className="brand" href="#"><img src="/zimboost-logo.png"/><span>Zim<span className="grad">Boost</span></span></a>}
 function App(){
   const [user,setUser]=useState(null), [authOpen,setAuthOpen]=useState(false), [mobile,setMobile]=useState(false);
   const [authMode,setAuthMode]=useState('signin'), [email,setEmail]=useState(''), [password,setPassword]=useState('');
